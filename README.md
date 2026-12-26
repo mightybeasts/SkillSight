@@ -8,8 +8,6 @@ SkillSight pairs job seekers and recruiters around an explainable matching engin
 
 ## Screenshots
 
-> Drop PNGs into `docs/screenshots/` to enable. GitHub renders the missing-image alt text gracefully.
-
 | Mobile — Job match | Mobile — Resume builder | Web — Recruiter dashboard |
 | :---: | :---: | :---: |
 | ![Job match](docs/screenshots/mobile-job-match.png) | ![Resume builder](docs/screenshots/mobile-resume-builder.png) | ![Recruiter dashboard](docs/screenshots/web-recruiter-dashboard.png) |
@@ -186,8 +184,34 @@ Full schema: http://localhost:8000/docs once the API is running.
 - Auth is delegated to Supabase (Google OAuth + email).
 - File uploads are validated (PDF magic bytes, max 10MB) and scoped per user.
 
----
+## Authors
+- Faheem K
+- Hashir Muhammed
+- Faheem Abdurahiman S
+
+Developed as part of the MCA programme at Jain (May 2026).
+
+## Architecture at a glance
+
+| Layer | Technology |
+| --- | --- |
+| Web recruiter dashboard | Next.js |
+| Mobile app for job seekers | Expo (React Native) |
+| Authentication and file storage | Supabase Auth and Supabase Storage |
+| API | FastAPI on Python 3.11, containerised with Docker |
+| Background jobs | Celery with Redis |
+| Database and vector search | PostgreSQL with pgvector |
+| Embeddings | sentence-transformers `all-MiniLM-L6-v2` (384-dimensional) |
+| Resume parsing and NLP | PyMuPDF and spaCy |
+| Matching | scikit-learn cosine similarity, with explainable skill-gap analysis |
+| Validation and logging | Pydantic and Loguru |
+
+SkillSight provides explainable AI resume analysis and job matching, skill-gap identification, learning paths, and tailored resumes.
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request, see [SETUP.md](SETUP.md) for local development setup, and report security issues as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
-Private project. Not licensed for redistribution.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
