@@ -11,7 +11,7 @@ Thank you for your interest in SkillSight, an explainable AI resume analysis and
 ## Making changes
 
 1. Fork the repository and create a branch from `main` with a descriptive name, for example `fix/resume-parsing` or `feat/learning-paths`.
-2. Keep changes focused and consistent with the existing structure: `apps/web` (Next.js recruiter dashboard), `apps/mobile` (Expo app), `apps/api` (FastAPI service) and `packages/shared`.
+2. Keep changes focused and consistent with the existing structure: `apps/web` (Next.js recruiter dashboard), `apps/mobile` (Expo app), `services/api` (FastAPI service) and `packages/types`.
 3. Run the relevant checks for the area you changed (for example the lint and typecheck scripts defined in the workspace `package.json` files) and make sure existing behaviour still works.
 4. Use clear commit messages, for example `fix(api): handle empty resume text` or `docs: clarify setup steps`.
 
