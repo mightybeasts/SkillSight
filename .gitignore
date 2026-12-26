@@ -64,3 +64,13 @@ htmlcov/
 models/
 *.bin
 *.safetensors
+# Secrets and credentials (never commit real values)
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
