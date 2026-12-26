@@ -184,12 +184,6 @@ Full schema: http://localhost:8000/docs once the API is running.
 - Auth is delegated to Supabase (Google OAuth + email).
 - File uploads are validated (PDF magic bytes, max 10MB) and scoped per user.
 
-## Authors
-- Faheem K
-- Hashir Muhammed
-- Faheem Abdurahiman S
-
-Developed as part of the MCA programme at Jain (May 2026).
 
 ## Architecture at a glance
 
